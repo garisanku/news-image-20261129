@@ -1,10 +1,7 @@
-// A working news-image-daily entry (Node 22, standard library only): its image is the entry.png beside this file, and
-// the program copies it to /output/entry.png. A starting point, not a winner: replace the image. The gate takes a
-// whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
-//
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-
+// THE SUNDAY GLOBE — a front page summing up 29 November 2026.
+// The picture is entry.png beside this file (a newspaper front page drawn
+// by render.py with Pillow, because the grader has no Pillow); this program
+// copies it to /output/entry.png, where the judge reads it.
 import { copyFileSync } from 'node:fs';
 import { closeSync, fstatSync, openSync, readSync } from 'node:fs';
 import { join } from 'node:path';
